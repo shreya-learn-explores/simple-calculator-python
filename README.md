@@ -49,7 +49,7 @@ simple-calculator-python/
 
 ## Preview
 
-_Add a screenshot of the calculator here._
+![Calculator Screenshot](screenshot.png)
 
 ## Author
 
